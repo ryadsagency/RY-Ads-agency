@@ -1861,6 +1861,86 @@ src="https://www.facebook.com/tr?id=1469611672010512&ev=PageView&noscript=1"
 
     revealElements.forEach(el => revealObserver.observe(el));
   </script>
+  
+<!-- RY ADS AGENCY - TOP SOCIAL LINKS -->
+<style>
+  .ry-top-social {
+    background: #0B192C;
+    color: #fff;
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 18px;
+    padding: 7px 5%;
+    font-family: Inter, sans-serif;
+    font-size: 13px;
+  }
+
+  .ry-top-social a {
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.25s;
+  }
+
+  .ry-top-social a:hover {
+    color: #60A5FA;
+    transform: translateY(-2px);
+  }
+
+  .ry-top-social svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  @media(max-width: 600px) {
+    .ry-top-social {
+      justify-content: center;
+      gap: 25px;
+      padding: 9px 10px;
+      font-size: 12px;
+    }
+  }
+</style>
+
+<div class="ry-top-social">
+  <a href="https://www.instagram.com/ryadsagency/"
+     target="_blank" rel="noopener noreferrer">
+    <i data-lucide="instagram"></i> Instagram
+  </a>
+
+  <a href="https://www.facebook.com/share/1MFuKBBrVA/"
+     target="_blank" rel="noopener noreferrer">
+    <i data-lucide="facebook"></i> Facebook
+  </a>
+</div>
+
+<script>
+  // Update footer social links
+  document.querySelectorAll('.social-links a[aria-label="Instagram"]')
+    .forEach(link => {
+      link.href = 'https://www.instagram.com/ryadsagency/';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    });
+
+  document.querySelectorAll('.social-links a[aria-label="Facebook"]')
+    .forEach(link => {
+      link.href = 'https://www.facebook.com/share/1MFuKBBrVA/';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    });
+
+  // Render icons
+  if (window.lucide) {
+    lucide.createIcons();
+  }
+</script>
+<!-- END RY ADS AGENCY TOP SOCIAL LINKS -->
 </body>
 </html>
 
